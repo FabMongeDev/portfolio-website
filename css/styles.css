@@ -1,0 +1,196 @@
+/* ====================== VARIABLES GLOBALES ====================== */
+:root {
+    --primary-color: #1f1e1e;
+    --secondary-color: #2b3b50;
+    --accent-color: #38bdf8;
+    --text-color: #f0f0f0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    background-color: #f0f0f0;
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ====================== HEADER ====================== */
+
+header {
+    background-image: linear-gradient(135deg, var(--primary-color), var(--secondary-color), var(--primary-color));
+    color: var(--text-color);
+    padding: 1.5rem 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header:hover {
+    animation: gradiente 1.5s ease infinite;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text h1 {
+    margin-bottom: 1px;
+}
+
+
+#profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+/* ====================== NAV ====================== */
+
+
+
+nav {
+    background-color: var(--secondary-color);
+    padding: 0.9rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* ====================== MAIN ====================== */
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background-image: linear-gradient(135deg, var(--primary-color), var(--secondary-color), var(--primary-color)); 
+    color: var(--text-color);
+    padding: 0 1rem;
+    border-radius: 25px;
+    flex: 1;
+}
+
+.card-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    animation: gradiente 1.5s ease infinite;
+}
+/* ====================== SECTION ====================== */
+
+section {
+    margin-bottom: 2rem;
+    padding: 2rem;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* ====================== FOOTER ====================== */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 2rem 0 2rem;
+    text-align: center;
+}
+
+/* Contact methods*/
+#contact a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: white;
+    background-color: var(--secondary-color);
+    padding: 10px 16px;
+    border-radius: 50px;
+    margin: 5px;
+    background-size: 200% 200%;
+    transition: background-position 0.4s ease, transform 0.2s ease;
+}
+
+/* Gradients */
+a:has(.fa-whatsapp) {
+    background-image: linear-gradient(135deg, #128C7E, #25D366, #128C7E);
+}
+
+a:has(.fa-instagram) {
+    background-image: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+a:has(.fa-telegram) {
+    background-image: linear-gradient(135deg, #0088cc, #54c5f8, #0088cc);
+}
+
+a:has(.fa-envelope) {
+    background-image: linear-gradient(135deg, var(--accent-color), var(--secondary-color), var(--accent-color));
+}
+
+/* Hover: moves gradients */
+
+@keyframes gradiente {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#contact a:hover {
+    transform: scale(1.1);
+    animation: gradiente 1.5s ease infinite;
+}
